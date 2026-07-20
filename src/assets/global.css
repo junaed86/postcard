@@ -1,0 +1,50 @@
+/* src/assets/global.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+/* Perfect 1/3 and 2/3 Dashboard Grid Layout */
+.dashboard-grid-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* 1/3 Sidebar and 2/3 Charts */
+  gap: 16px;
+  height: calc(100vh - 64px); /* Fills screen below the 64px Header */
+  width: 100%;                /* Forces full width */
+  max-width: 100%;            /* Removes any artificial compression barriers */
+  padding: 16px;              /* Standard bounding border padding inside the screen edge */
+  box-sizing: border-box;
+}
+
+/* Premium smooth scrollbar for your M1 List */
+.cyber-list-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.cyber-list-scrollbar::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+.cyber-list-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.cyber-list-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #0284c7; /* Sky blue hover state */
+}
+
+/* Balanced Soft Map Arcs */
+@keyframes pathFlow {
+  to {
+    stroke-dashoffset: -30;
+  }
+}
+.map-travel-arc {
+  stroke: #0284c7;
+  stroke-width: 2.5;
+  stroke-dasharray: 6, 4;
+  animation: pathFlow 2s linear infinite;
+}
